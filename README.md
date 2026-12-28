@@ -4,11 +4,11 @@
   <a href="https://www.gitskins.com/github-profile-readme-generator?utm_source=github_readme&amp;utm_medium=readme&amp;utm_campaign=header_image&amp;utm_content=luisaraujoc"><img src="https://www.gitskins.com/api/section/hero?username=luisaraujoc&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F77895438%3Fu%3D610451d1d3aa1432af0f11a29de03e4c7e86569f%26v%3D4" alt="luisaraujoc hero visual" /></a>
 </p>
 
-**Luís Couto** · Frontend or full-stack engineer
+**Luís Couto** · Backend engineer
 
 ## Operating principles
 
-<pre><code>ROLE        = Frontend or full-stack engineer
+<pre><code>ROLE        = Backend engineer
 LOCATION    = Eunápolis - BA, Brasil
 PUBLIC_REPOS = 3
 COMMUNITY   = 8 followers</code></pre>
